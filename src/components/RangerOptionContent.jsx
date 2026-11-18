@@ -1,3 +1,4 @@
+import DocumentLinks from "@/components/DocumentLinks";
 export default function RangerOptionContent({ content = "", experience = 0 }) {
   const parsedContent = JSON.parse(content);
   return (
@@ -44,6 +45,16 @@ export default function RangerOptionContent({ content = "", experience = 0 }) {
           >
             {parsedContent[experience].description}
           </p>
+          {"viewLabel" in parsedContent[experience] && (
+            <DocumentLinks
+              view={parsedContent[experience].view}
+              viewLabel={parsedContent[experience].viewLabel}
+              download={parsedContent[experience].download}
+              downloadLabel={parsedContent[experience].downloadLabel}
+              downloadName={parsedContent[experience].downloadName}
+              pendingLabel={parsedContent[experience].pendingLabel}
+            />
+          )}
           <section className="flex flex-row lg:justify-end md:justify-start h-fit w-full pr-0 p-1 lg:-mr-2 lg:mt-auto shrink-0">
             <div className="flex flex-wrap gap-x-2 gap-y-1 text-sm lg:justify-end md:justify-start">
               {parsedContent[experience].frameworks

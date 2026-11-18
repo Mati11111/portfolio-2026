@@ -21,6 +21,9 @@ const experiences = JSON.stringify(
 );
 const careers = JSON.stringify(Object.values(tData.body.ranger.careers));
 const projects = JSON.stringify(Object.values(tData.body.ranger.projects));
+const documents = JSON.stringify(
+    Object.values(tData.body.ranger.documents),
+);
 ---
 
 <section class="flex flex-col w-full h-full">
@@ -56,6 +59,12 @@ const projects = JSON.stringify(Object.values(tData.body.ranger.projects));
             >
                 {tl("terminal.terminal-projects-dir")}
             </p>
+            <p
+                class="text-nowrap overflow-hidden text-ellipsis max-w-[70%] content-section hidden"
+                data-section-index="3"
+            >
+                {tl("terminal.terminal-documents-dir")}
+            </p>
         </span>
         <section
             id="terminal-content-main"
@@ -82,6 +91,12 @@ const projects = JSON.stringify(Object.values(tData.body.ranger.projects));
                     data-section-index="2"
                 >
                     {tl("terminal.terminal-projects-dir")}
+                </p>
+                <p
+                    class="text-nowrap overflow-hidden text-ellipsis max-w-[70%] content-section h-full hidden"
+                    data-section-index="3"
+                >
+                    {tl("terminal.terminal-documents-dir")}
                 </p>
             </span>
             <div
@@ -124,6 +139,12 @@ const projects = JSON.stringify(Object.values(tData.body.ranger.projects));
                         data-section-index="2"
                     >
                         <RangerShowOptions client:load content={projects} />
+                    </div>
+                    <div
+                        class="content-section h-full hidden"
+                        data-section-index="3"
+                    >
+                        <RangerShowOptions client:load content={documents} />
                     </div>
                 </section>
             </div>

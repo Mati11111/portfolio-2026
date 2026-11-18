@@ -14,7 +14,7 @@
     "placeholder": "CONTENT GOES HERE",
     "resume": "Computer Engineer and Full-Stack Developer with remote work experience, specialized in building web platforms and optimizing user flows and performance. I have worked with React, the MERN stack, Node.js, Docker, CI/CD, ETL (Informatica PowerCenter), SQL, Power BI and AWS, and integrated distributed technologies such as Stellar and Soroban. Experienced in project management and teamwork with Jira. Driven by continuous improvement, process efficiency and the adoption of new technologies.",
     "ranger": {
-      "options": ["Work experience", "Education", "Personal projects"],
+      "options": ["Work experience", "Education", "Personal projects", "Documents"],
       "job_experiences": [
         {
           "text": ".txt",
@@ -69,6 +69,34 @@
           "date": "Mar 2023 – Jun 2023",
           "duration": "4 Months",
           "frameworks": ["AWS", "Linux", "OracleSQL"]
+        }
+      ],
+      "documents": [
+        {
+          "text": ".svg",
+          "company_name": "Cover letter",
+          "role": "Cover letter",
+          "status": "Full career overview",
+          "description": "Complete overview of my career: every role, education and skills, written in plain language with less technical detail. View it in the browser as an SVG or download it as a PDF.",
+          "view": "https://www.mati-dev.cl/components/documents/carta-presentacion.svg",
+          "viewLabel": "View SVG",
+          "download": "https://www.mati-dev.cl/components/documents/carta-presentacion.pdf",
+          "downloadName": "carta_presentacion_matias_chaparro.pdf",
+          "downloadLabel": "Download PDF",
+          "frameworks": []
+        },
+        {
+          "text": ".pdf",
+          "company_name": "CV",
+          "role": "CV",
+          "status": "One page, technical",
+          "description": "One-page technical CV with my latest roles and specialized technologies. It opens in a new window and can be downloaded as a PDF.",
+          "view": "https://www.mati-dev.cl/components/documents/cv.pdf",
+          "viewLabel": "Open in new window",
+          "download": "https://www.mati-dev.cl/components/documents/cv.pdf",
+          "downloadName": "cv_matias_chaparro.pdf",
+          "downloadLabel": "Download PDF",
+          "frameworks": []
         }
       ],
       "careers": [
@@ -243,6 +271,7 @@
     "terminal-experience-dir": "/work_experience",
     "terminal-career-dir": "/education",
     "terminal-projects-dir": "/personal_projects",
+    "terminal-documents-dir": "/documents",
     "terminal-skills-dir": "/skills",
     "terminal-ranger": "ranger",
     "terminal-htop": "htop",
