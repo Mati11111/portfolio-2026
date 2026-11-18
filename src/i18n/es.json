@@ -12,7 +12,7 @@
   },
   "body": {
     "placeholder": "EL CONTENIDO VA AQUÍ",
-    "resume": "Ingeniero Civil Informático y Desarrollador Full-Stack con experiencia en trabajo remoto, especializado en el desarrollo de plataformas web y la optimización de flujos de usuario y rendimiento. He trabajado con React, el stack MERN, Node.js, Docker, CI/CD, ETL (Informatica PowerCenter), SQL, Power BI y AWS, e integrado tecnologías distribuidas como Stellar y Soroban. Con experiencia en gestión de proyectos y trabajo en equipo con Jira. Me motivan la mejora continua, la eficiencia de los procesos y la adopción de nuevas tecnologías.",
+    "resume": "Ingeniero Civil Informático y Desarrollador Full-Stack, actualmente en Anticipa S.A. desarrollando soluciones para el sector salud público (FONASA). Especializado en el desarrollo de plataformas web y en arquitecturas escalables y mantenibles, con React, TypeScript, Tailwind y Zustand en el frontend, y Python, FastAPI, SQLAlchemy y PostgreSQL en el backend, con migraciones en Alembic y pruebas automatizadas con Pytest y Vitest. Cuenta además con experiencia en el stack MERN, Node.js, Docker, CI/CD, ETL (Informatica PowerCenter), SQL, Power BI y AWS, y en la integración de tecnologías distribuidas como Stellar y Soroban. Integra agentes de IA en su flujo de desarrollo y se encuentra ampliando sus conocimientos en ciberseguridad. Lo motivan la mejora continua, la eficiencia de los procesos y la adopción de nuevas tecnologías.",
     "ranger": {
       "options": ["Experiencia laboral", "Formación", "Proyectos personales", "Documentos"],
       "job_experiences": [
@@ -20,10 +20,10 @@
           "text": ".txt",
           "company_name": "Anticipa (Fonasa)",
           "role": "Desarrollador Full-Stack",
-          "description": "Desarrollo backend para el sector salud público (FONASA). Diseñé e implementé microservicios y APIs con Python, FastAPI y SQLAlchemy, construyendo la lógica de negocio sobre una arquitectura escalable y mantenible para procesos internos críticos.",
+          "description": "Desarrollo full stack para el sector salud público (FONASA). Construcción de interfaces con React, TypeScript, Tailwind y Zustand, y de microservicios y APIs con Python, FastAPI y SQLAlchemy sobre PostgreSQL. Migraciones de base de datos con Alembic, autenticación JWT con control de acceso por roles, almacenamiento en AWS S3, entornos con Docker y pruebas automatizadas con Pytest y Vitest.",
           "date": "Abr 2026 - Presente",
-          "duration": "6 MESES",
-          "frameworks": ["FastAPI", "SQLAlchemy", "PostgreSQL"]
+          "duration": "8 MESES",
+          "frameworks": ["FastAPI", "SQLAlchemy", "PostgreSQL", "React", "TypeScript", "Tailwind", "Zustand", "Alembic"]
         },
         {
           "text": ".txt",
@@ -77,7 +77,7 @@
           "company_name": "Carta de presentación",
           "role": "Carta de presentación",
           "status": "Recorrido completo",
-          "description": "Recorrido completo de mi trayectoria: cada cargo, formación y habilidades, con un lenguaje simple y menos técnico. Se puede ver como SVG en el navegador o descargar en PDF.",
+          "description": "Recorrido completo de su trayectoria profesional, formación y habilidades, en un formato poco técnico. Disponible para ver en SVG o descargar en PDF.",
           "view": "https://www.mati-dev.cl/components/documents/carta-presentacion.svg",
           "viewLabel": "Ver SVG",
           "download": "https://www.mati-dev.cl/components/documents/carta-presentacion.pdf",
@@ -90,7 +90,7 @@
           "company_name": "CV",
           "role": "CV",
           "status": "Una página, técnico",
-          "description": "CV técnico de una página con mis últimos cargos y tecnologías especializadas. Se abre en una ventana nueva y se puede descargar en PDF.",
+          "description": "CV técnico de una página con sus últimos cargos y tecnologías especializadas. Se abre en una ventana nueva o se descarga en PDF.",
           "view": "https://www.mati-dev.cl/components/documents/cv.pdf",
           "viewLabel": "Abrir en ventana nueva",
           "download": "https://www.mati-dev.cl/components/documents/cv.pdf",
@@ -192,13 +192,25 @@
               "framework": "FastAPI",
               "area": "Backend",
               "language": "Python",
-              "experience_time": "8 MESES"
+              "experience_time": "9 MESES"
             },
             {
               "framework": "SQLAlchemy",
               "area": "Backend",
               "language": "Python",
-              "experience_time": "8 MESES"
+              "experience_time": "9 MESES"
+            },
+            {
+              "framework": "TypeScript",
+              "area": "Frontend",
+              "language": "TypeScript",
+              "experience_time": "9 MESES"
+            },
+            {
+              "framework": "Zustand",
+              "area": "Frontend",
+              "language": "TypeScript",
+              "experience_time": "9 MESES"
             },
             {
               "framework": "NextJs",
