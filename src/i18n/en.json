@@ -261,6 +261,19 @@
               "experience_time": "1 YEAR"
             }
           ]
+        },
+        {
+          "text": ".txt",
+          "company_name": "Component library",
+          "description": "Reusable component library built with React, TypeScript and Tailwind, with documentation and interactive examples. It speeds up application development while keeping a consistent, distinctive visual identity.",
+          "status": "In progress",
+          "view": "https://www.mati-dev.cl/components",
+          "viewLabel": "View library",
+          "frameworks": [
+            "React",
+            "TypeScript",
+            "Tailwind"
+          ]
         }
       ]
     }

@@ -261,6 +261,19 @@
               "experience_time": "1 AÑO"
             }
           ]
+        },
+        {
+          "text": ".txt",
+          "company_name": "Librería de componentes",
+          "description": "Librería de componentes reutilizables en React, TypeScript y Tailwind, con documentación y ejemplos interactivos. Permite desarrollar aplicaciones con mayor rapidez y con una identidad visual propia y consistente.",
+          "status": "En desarrollo",
+          "view": "https://www.mati-dev.cl/components",
+          "viewLabel": "Ver librería",
+          "frameworks": [
+            "React",
+            "TypeScript",
+            "Tailwind"
+          ]
         }
       ]
     }

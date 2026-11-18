@@ -1,6 +1,6 @@
 /**
  * Enlaces para abrir y descargar un documento.
- * Si falta la URL de una acción, se muestra atenuada con la etiqueta "pendiente".
+ * Solo se muestran las acciones con etiqueta. Si falta su URL, se ve atenuada.
  *
  * @param {object} props
  * @param {string} [props.view] URL para abrir en una ventana nueva.
@@ -26,24 +26,26 @@ export default function DocumentLinks({
   ];
   return (
     <div className="flex flex-wrap gap-x-5 gap-y-2 xl:text-sm md:text-sm">
-      {actions.map(({ key, url, label, isDownload }) =>
-        url ? (
-          <a
-            key={key}
-            href={url}
-            {...(isDownload
-              ? { download: downloadName || true }
-              : { target: "_blank", rel: "noopener noreferrer" })}
-            className="underline w-fit"
-          >
-            {label}
-          </a>
-        ) : (
-          <span key={key} className="w-fit opacity-50">
-            {label} ({pendingLabel})
-          </span>
-        ),
-      )}
+      {actions
+        .filter(({ label }) => label)
+        .map(({ key, url, label, isDownload }) =>
+          url ? (
+            <a
+              key={key}
+              href={url}
+              {...(isDownload
+                ? { download: downloadName || true }
+                : { target: "_blank", rel: "noopener noreferrer" })}
+              className="underline w-fit"
+            >
+              {label}
+            </a>
+          ) : (
+            <span key={key} className="w-fit opacity-50">
+              {pendingLabel ? `${label} (${pendingLabel})` : label}
+            </span>
+          ),
+        )}
     </div>
   );
 }
