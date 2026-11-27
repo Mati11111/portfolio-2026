@@ -4,11 +4,80 @@ import { createTranslator } from "@/i18n";
 
 const tl = createTranslator(Astro.currentLocale);
 const heading = tl("presentation.heading");
+const role = tl("presentation.hudRole");
+const system = tl("presentation.hudSystem");
+const year = new Date().getFullYear();
 ---
 
-<section>
+<section class="relative w-full">
     <!-- H1 real y siempre presente para SEO y lectores de pantalla.
          Queda visualmente oculto; la animación "MATI </>" es decorativa. -->
     <h1 class="sr-only">{heading}</h1>
     <PresentationAnimation client:visible />
+
+    <!-- Marcas HUD decorativas (graphic realism) -->
+    <div
+        aria-hidden="true"
+        class="hud-appear pointer-events-none absolute inset-0 text-text-presentation"
+    >
+        <span class="hud-pulse absolute top-6 left-6 text-xl font-light hud-accent">+</span>
+        <span class="absolute top-6 right-6 text-xl font-light">+</span>
+        <span class="absolute bottom-6 left-6 text-xl font-light">+</span>
+        <span class="absolute bottom-6 right-6 text-xl font-light">+</span>
+
+        <p class="hud-label absolute top-7 left-14 hidden sm:block">
+            <span data-scramble data-scramble-delay="1400"
+                >SYS/MATI · {system}</span
+            >
+        </p>
+        <p class="hud-label absolute top-7 right-14 hidden sm:block">
+            <span data-scramble data-scramble-delay="1500">v{year} ·</span>
+            <span class="hud-blink">ONLINE</span>
+        </p>
+
+        <div
+            class="absolute bottom-16 left-6 right-6 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between"
+        >
+            <div class="flex flex-col gap-2">
+                <div class="flex items-center gap-3">
+                    <span class="hud-barcode"></span>
+                    <span id="hud-digits" class="text-sm tracking-widest tabular-nums">28 93</span>
+                    <span class="hud-spin text-sm font-light">×</span>
+                </div>
+                <p class="hud-label opacity-70">
+                    COMPILING... <span id="hud-progress">██████░░</span>
+                    <br />HANDSHAKE <span id="hud-handshake">[OK]</span>
+                </p>
+            </div>
+            <span class="hud-block w-fit text-xs sm:text-sm lg:text-base">
+                <span data-scramble data-scramble-delay="1600">{role}</span>
+            </span>
+        </div>
+    </div>
 </section>
+
+<script>
+    // Animación de las marcas HUD del intro: dígitos, progreso y handshake.
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const digits = document.getElementById("hud-digits");
+    const progress = document.getElementById("hud-progress");
+    const handshake = document.getElementById("hud-handshake");
+
+    if (!reduce && digits && progress && handshake) {
+        const TOTAL = 8;
+        let step = 0;
+        const two = () => String(Math.floor(Math.random() * 90) + 10);
+
+        setInterval(() => {
+            digits.textContent = `${two()} ${two()}`;
+        }, 900);
+
+        setInterval(() => {
+            step = (step + 1) % (TOTAL + 4); // 4 ticks de pausa al completar
+            const filled = Math.min(step, TOTAL);
+            progress.textContent = "█".repeat(filled) + "░".repeat(TOTAL - filled);
+            handshake.textContent = filled === TOTAL ? "[OK]" : "[..]";
+            handshake.classList.toggle("hud-accent", filled === TOTAL);
+        }, 220);
+    }
+</script>

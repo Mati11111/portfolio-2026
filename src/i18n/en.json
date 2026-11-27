@@ -5,6 +5,8 @@
     "metaDescription": "Portfolio of Matías Chaparro, a Computer Engineer specialized in full-stack development."
   },
   "presentation": {
+    "hudRole": "Computer Science Engineer · Full-Stack",
+    "hudSystem": "Portfolio / Santiago CL",
     "heading": "Matías Chaparro — Computer Engineer and Full-Stack Developer"
   },
   "a11y": {
@@ -306,6 +308,10 @@
     "terminal-dots": ":"
   },
   "footer": {
+    "channels": "Contact channels",
+    "copy": "Copy",
+    "copied": "Copied",
+    "open": "Open",
     "github": "Github",
     "github-link": "https://github.com/Mati11111",
     "linkedin": "LinkedIn",

@@ -3,7 +3,9 @@ import TerminalWelcomePart2 from "@/components/TerminalWelcomeSection.astro";
 import TerminalCommand from "@/components/TerminalCommand.astro";
 ---
 
-<section class="relative w-[90%] h-[90%]">
+<section
+    class="relative w-[90%] min-h-[99vh] lg:min-h-[45vh] flex flex-row items-center justify-end"
+>
     <div
         role="img"
         aria-label="Terminal Linux simulada"
@@ -16,7 +18,7 @@ import TerminalCommand from "@/components/TerminalCommand.astro";
         />
     </div>
     <div
-        class="flex flex-row z-30 w-full h-full right-0 absolute items-center justify-center lg:w-[70%]"
+        class="relative flex flex-row z-30 w-full items-center justify-center lg:w-[70%]"
     >
         <TerminalWelcomePart2 />
     </div>

@@ -61,7 +61,10 @@ function getDoubleContentList(
         <section class="flex flex-row">
             {
                 headerContentList.map((content, index) => (
-                    <span class="lg:text-sm sm:text-sm text-nowrap text-ellipsis flex flex-col justify-center items-center h-10 w-full">
+                    <span
+                        data-scramble
+                        class="lg:text-sm sm:text-sm text-nowrap text-ellipsis flex flex-col justify-center items-center h-10 w-full"
+                    >
                         {content}
                     </span>
                 ))

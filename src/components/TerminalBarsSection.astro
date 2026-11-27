@@ -32,7 +32,10 @@ const projects = JSON.stringify(Object.values(tData.body.ranger.projects));
             id="terminal-header-main"
             class="flex flex-row justify-center items-center bg-bg-primary text-text-tertiary min-h-10 w-full px-4"
         >
-            <p class="text-nowrap overflow-hidden text-ellipsis max-w-[70%]">
+            <p
+                data-scramble
+                class="text-nowrap overflow-hidden text-ellipsis max-w-[70%]"
+            >
                 {tl("terminal.terminal-remote-header")}
                 {tl("terminal.terminal-folder-symbol")}{
                     tl("terminal.terminal-main-folder")

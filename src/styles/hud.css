@@ -1,0 +1,457 @@
+/* ==========================================================================
+   HUD / "graphic realism": capa visual sobre las terminales existentes.
+   Solo usa la fuente Stellar, jugando con peso, tamaño y tracking.
+   Colores: los de la paleta + un único acento (--color-accent).
+   ========================================================================== */
+
+:root {
+    --hud-mark: #181818;
+    --hud-invert-bg: #181818;
+    --hud-invert-fg: #dddddd;
+    --grid-bg: #c4c4c1;
+    --grid-line: rgb(24 24 24 / 0.07);
+    --grid-major: rgb(24 24 24 / 0.14);
+    --color-accent: #ff5f1f;
+    --color-ink: #181818;
+    --hud-line: 2px;
+    --hud-corner: 14px;
+}
+
+/* Etiqueta técnica: chica, mayúscula, muy espaciada */
+.hud-label {
+    font-size: 0.625rem;
+    font-weight: 500;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    line-height: 1.4;
+}
+
+/* Bloque invertido tipo "COLLECTOR'S EDITION" */
+.hud-block {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    background: var(--color-text-presentation);
+    color: var(--color-ink);
+}
+
+/* Código de barras decorativo */
+.hud-barcode {
+    display: inline-block;
+    width: 4.5rem;
+    height: 0.75rem;
+    background: repeating-linear-gradient(
+        90deg,
+        currentColor 0 2px,
+        transparent 2px 3px,
+        currentColor 3px 4px,
+        transparent 4px 7px,
+        currentColor 7px 10px,
+        transparent 10px 12px
+    );
+}
+
+/* Aparición diferida de las marcas del intro */
+/* Animaciones de las marcas */
+.hud-barcode {
+    animation: hudScan 1.2s steps(6) infinite;
+}
+
+.hud-spin {
+    display: inline-block;
+    animation: hudSpin 3s steps(1) infinite;
+}
+
+.hud-blink {
+    animation: hudBlink 2.4s steps(1) infinite;
+}
+
+.hud-pulse {
+    animation: hudPulse 1.6s ease-in-out infinite;
+}
+
+@keyframes hudScan {
+    to {
+        background-position-x: 12px;
+    }
+}
+
+@keyframes hudSpin {
+    0%,
+    70% {
+        transform: rotate(0deg);
+    }
+    71%,
+    100% {
+        transform: rotate(45deg);
+    }
+}
+
+@keyframes hudBlink {
+    0%,
+    80% {
+        opacity: 1;
+    }
+    81%,
+    90% {
+        opacity: 0.2;
+    }
+}
+
+@keyframes hudPulse {
+    0%,
+    100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.35;
+    }
+}
+
+.hud-appear {
+    opacity: 0;
+    animation: fadeIn 0.8s ease-out 1.4s forwards;
+}
+
+/* ---------- Terminales: esquinas de registro ---------- */
+[id^="show-terminal"]::after {
+    content: "";
+    position: absolute;
+    inset: -7px;
+    pointer-events: none;
+    z-index: 40;
+    --c: var(--hud-mark);
+    --a: var(--color-accent);
+    background:
+        linear-gradient(var(--a), var(--a)) top left / var(--hud-corner) var(--hud-line),
+        linear-gradient(var(--a), var(--a)) top left / var(--hud-line) var(--hud-corner),
+        linear-gradient(var(--c), var(--c)) top right / var(--hud-corner) var(--hud-line),
+        linear-gradient(var(--c), var(--c)) top right / var(--hud-line) var(--hud-corner),
+        linear-gradient(var(--c), var(--c)) bottom left / var(--hud-corner) var(--hud-line),
+        linear-gradient(var(--c), var(--c)) bottom left / var(--hud-line) var(--hud-corner),
+        linear-gradient(var(--c), var(--c)) bottom right / var(--hud-corner) var(--hud-line),
+        linear-gradient(var(--c), var(--c)) bottom right / var(--hud-line) var(--hud-corner);
+    background-repeat: no-repeat;
+}
+
+/* ---------- Terminales: barra de título ---------- */
+[id^="show-terminal"] > :first-child {
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-weight: 500;
+    font-size: 0.7rem;
+}
+
+/* Marca de acento a la izquierda y código de barras a la derecha */
+[id^="show-terminal"] > :first-child::before {
+    content: "";
+    flex: none;
+    width: 0.5rem;
+    height: 0.5rem;
+    margin-right: 0.75rem;
+    background: var(--color-accent);
+}
+
+[id^="show-terminal"] > :first-child::after {
+    content: "";
+    flex: none;
+    width: 2.5rem;
+    height: 0.5rem;
+    margin-left: 0.75rem;
+    opacity: 0.6;
+    background: repeating-linear-gradient(
+        90deg,
+        currentColor 0 2px,
+        transparent 2px 3px,
+        currentColor 3px 5px,
+        transparent 5px 7px
+    );
+}
+
+/* Terminales de comando (las de atrás): la barra de título es un <section>.
+   Se alinea a la izquierda para que el texto se lea aunque la terminal de
+   adelante tape su mitad derecha. */
+[id^="show-terminal"] > section:first-child {
+    width: 100%;
+    min-height: 2.5rem;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 1rem;
+    background: var(--color-bg-primary);
+}
+
+[id^="show-terminal"] > section:first-child > span {
+    width: auto;
+    height: auto;
+    overflow: hidden;
+}
+
+/* ---------- Ranger: listas ---------- */
+#leftList .list-item-left,
+#leftContainer ~ section li,
+[id^="show-terminal"] ul li {
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 400;
+}
+
+/* Ítem seleccionado: negro de siempre + marca naranja a la izquierda */
+#leftList .list-item-left.bg-bg-variant,
+[id^="show-terminal"] ul li.bg-variant {
+    background: var(--hud-invert-bg);
+    color: var(--hud-invert-fg);
+    border-color: var(--hud-invert-bg);
+    box-shadow: inset 3px 0 0 var(--color-accent);
+}
+
+/* ---------- Ranger: panel de detalle ---------- */
+#right-role {
+    text-transform: uppercase;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    line-height: 1.1;
+}
+
+#right-company {
+    margin-top: 0.5rem;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+}
+
+#right-date:not(:empty) {
+    display: inline-block;
+    width: fit-content;
+    padding: 0.15rem 0.6rem;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    background: var(--hud-invert-bg);
+    color: var(--hud-invert-fg);
+}
+
+/* ---------- Footer: marco HUD ---------- */
+#footer {
+    position: relative;
+    justify-content: center;
+    row-gap: 0.75rem;
+    height: auto;
+    min-height: 100%;
+    padding: 2.75rem 0 2.5rem;
+    border-top: 1px solid color-mix(in srgb, var(--color-text-presentation) 25%, transparent);
+}
+
+.hud-accent {
+    color: var(--color-accent);
+}
+
+.hud-square {
+    display: inline-block;
+    width: 0.5rem;
+    height: 0.5rem;
+    background: var(--color-accent);
+}
+
+:root.dark {
+    --hud-mark: #dddddd;
+    --hud-invert-bg: #dddddd;
+    --hud-invert-fg: #181818;
+    --grid-bg: #1c1d1f;
+    --grid-line: rgb(221 221 221 / 0.05);
+    --grid-major: rgb(221 221 221 / 0.1);
+}
+
+/* ---------- Fondo: cuadrícula técnica (reemplaza los puntos) ---------- */
+html body {
+    background-color: var(--grid-bg);
+    background-image:
+        linear-gradient(var(--grid-major) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid-major) 1px, transparent 1px),
+        linear-gradient(var(--grid-line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+    background-size:
+        120px 120px,
+        120px 120px,
+        24px 24px,
+        24px 24px;
+    background-position: center top;
+}
+
+/* ---------- Detalles globales ---------- */
+::selection {
+    background: var(--color-accent);
+    color: var(--color-ink);
+}
+
+:focus-visible {
+    outline-color: var(--color-accent) !important;
+    border-radius: 0 !important;
+}
+
+/* Cursores de las terminales en naranja */
+[id^="show-terminal"] .bg-selected {
+    background: var(--color-accent);
+}
+
+/* Scroll con bordes rectos */
+::-webkit-scrollbar-thumb,
+#rightList::-webkit-scrollbar-thumb {
+    border-radius: 0 !important;
+}
+
+/* ---------- Interruptores HUD (tema e idioma) ---------- */
+.hud-switch {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 0.4rem;
+    background: var(--color-ink);
+    color: var(--color-text-presentation);
+    border: 1px solid color-mix(in srgb, var(--color-text-presentation) 30%, transparent);
+    font-size: 0.6rem;
+    font-weight: 500;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: border-color 0.2s ease;
+}
+
+.hud-switch:hover {
+    border-color: var(--color-accent);
+}
+
+.hud-switch-label {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.hud-switch-label::before {
+    content: "";
+    width: 0.35rem;
+    height: 0.35rem;
+    background: var(--color-accent);
+}
+
+.hud-switch-track {
+    display: flex;
+    border: 1px solid color-mix(in srgb, var(--color-text-presentation) 30%, transparent);
+    cursor: pointer;
+}
+
+.hud-switch-cell {
+    padding: 0.15rem 0.4rem 0.15rem 0.5rem;
+    cursor: pointer;
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.hud-switch-cell.is-active {
+    background: var(--color-text-presentation);
+    color: var(--color-ink);
+    box-shadow: inset 0 -2px 0 var(--color-accent);
+}
+
+.hud-switch.is-busy .hud-switch-track {
+    animation: hudBlink 0.3s steps(1) infinite;
+}
+
+/* ---------- Terminales: más HUD ---------- */
+body {
+    counter-reset: hud-win;
+}
+
+[id^="show-terminal"] {
+    counter-increment: hud-win;
+    border-width: 1px !important;
+}
+
+/* Etiqueta de ventana fuera del marco: WIN/01 · SSH · LIVE */
+[id^="show-terminal"]::before {
+    content: "WIN/0" counter(hud-win) "\00a0\00a0·\00a0\00a0SSH\00a0\00a0·\00a0\00a0LIVE";
+    position: absolute;
+    top: -1.5rem;
+    left: 0;
+    font-size: 0.6rem;
+    font-weight: 500;
+    letter-spacing: 0.3em;
+    color: var(--hud-mark);
+    opacity: 0.7;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+/* Líneas de barrido muy suaves sobre el cuerpo (efecto monitor) */
+[id^="show-terminal"] > :not(:first-child) {
+    background-image: repeating-linear-gradient(
+        to bottom,
+        rgb(128 128 128 / 0.06) 0 1px,
+        transparent 1px 3px
+    );
+}
+
+/* Barra de título: borde inferior naranja fino */
+[id^="show-terminal"] > :first-child {
+    box-shadow: inset 0 -1px 0 var(--color-accent);
+}
+
+/* ---------- Footer: enlaces de contacto ---------- */
+.hud-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.5rem 0.8rem;
+    border: 1px solid color-mix(in srgb, var(--color-text-presentation) 30%, transparent);
+    background: transparent;
+    color: var(--color-text-presentation);
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition:
+        border-color 0.2s ease,
+        background-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.hud-link > span {
+    cursor: pointer;
+}
+
+.hud-link-index {
+    font-size: 0.55rem;
+    opacity: 0.5;
+}
+
+.hud-link-action {
+    font-size: 0.6rem;
+    opacity: 0.6;
+    transition: transform 0.2s ease;
+}
+
+.hud-link:hover,
+.hud-link:focus-visible {
+    border-color: var(--color-accent);
+    background: color-mix(in srgb, var(--color-text-presentation) 6%, transparent);
+}
+
+.hud-link:hover .hud-link-action {
+    transform: translate(2px, -2px);
+    opacity: 1;
+}
+
+.hud-link.is-done {
+    border-color: var(--color-accent);
+}
+
+.hud-link.is-done .hud-link-action {
+    color: var(--color-accent);
+    opacity: 1;
+}

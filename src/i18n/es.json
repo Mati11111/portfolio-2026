@@ -5,6 +5,8 @@
     "metaDescription": "Portafolio de Matías Chaparro, Ingeniero Civil Informático especializado en desarrollo full-stack."
   },
   "presentation": {
+    "hudRole": "Ingeniero Civil Informático · Full-Stack",
+    "hudSystem": "Portafolio / Santiago CL",
     "heading": "Matías Chaparro — Ingeniero Civil Informático y Desarrollador Full-Stack"
   },
   "a11y": {
@@ -306,6 +308,10 @@
     "terminal-dots": ":"
   },
   "footer": {
+    "channels": "Canales de contacto",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "open": "Abrir",
     "github": "Github",
     "github-link": "https://github.com/Mati11111",
     "linkedin": "LinkedIn",

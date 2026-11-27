@@ -6,19 +6,22 @@ const tl = createTranslator(Astro.currentLocale);
 <section class="flex flex-col w-full h-full xl:text-2xl md:text-sm">
     <div
         id="show-terminal-welcome"
-        class="opacity-0 flex flex-col justify-start bg-transparent z-20 absolute w-full h-[85%] items-center border-bg-variant border-2"
+        class="opacity-0 flex flex-col justify-start bg-transparent z-20 relative w-full items-center border-bg-variant border-2"
     >
         <span
             class="lg:text-sm sm:text-sm text-nowrap text-ellipsis flex flex-row justify-center items-center bg-bg-primary text-text-tertiary min-h-10 w-full"
         >
-            {tl("terminal.terminal-remote-header")}
-            {tl("terminal.terminal-folder-symbol")}
+            <span data-scramble
+                >{tl("terminal.terminal-remote-header")}{
+                    tl("terminal.terminal-folder-symbol")
+                }</span
+            >
             <p id="terminal-welcome-folder" class="opacity-0">
                 {tl("terminal.terminal-main-folder")}
             </p>
         </span>
         <section
-            class="text-bg-primary bg-bg-secondary h-full w-full p-5 overflow-scroll"
+            class="text-bg-primary bg-bg-secondary w-full p-5"
         >
             <div class="flex flex-col lg:text-lg sm:text-sm">
                 <div class="flex flex-row pb-3">

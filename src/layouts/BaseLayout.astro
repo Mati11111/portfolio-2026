@@ -130,6 +130,12 @@ const ogImageAlt =
 </html>
 
 <script>
+    // Efecto de texto "decodificar" en todos los [data-scramble] del sitio.
+    import { initScramble } from "@/scripts/scramble";
+    initScramble();
+</script>
+
+<script>
     const footer = document.getElementById("footer");
     const observer = new IntersectionObserver(
         ([entry]) => {

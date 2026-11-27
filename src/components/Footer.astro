@@ -8,183 +8,156 @@ import LanguageToggle from "@/components/LanguageToggle";
 
 const tl = createTranslator(Astro.currentLocale);
 const currentYear = new Date().getFullYear();
+const newTab = tl("footer.opens-new-tab");
 ---
 
-<section class="flex flex-col">
-    <nav
-        id="footer-icons-container"
-        aria-label={tl("footer.socials-label")}
-        class="flex flex-row items-center justify-center gap-x-5 text-2xl opacity-0"
+<!-- Marcas HUD decorativas del footer -->
+<div
+    aria-hidden="true"
+    class="pointer-events-none absolute inset-0 text-text-presentation"
+>
+    <span class="absolute top-3 left-4 font-light hud-accent">+</span>
+    <span class="absolute top-3 right-4 font-light">+</span>
+    <span class="absolute bottom-3 left-4 font-light">+</span>
+    <span class="absolute bottom-3 right-4 font-light hud-accent">+</span>
+
+    <div class="absolute top-4 left-10 hidden sm:flex items-center gap-3">
+        <span class="hud-square"></span>
+        <span class="hud-label" data-scramble>END OF TRANSMISSION</span>
+    </div>
+    <p class="hud-label absolute top-4 right-10 hidden sm:block opacity-70">
+        <span data-scramble data-scramble-delay="150"
+            >SIGNAL [OK] · MATI-DEV.CL</span
+        >
+    </p>
+    <div
+        class="absolute bottom-4 left-10 hidden sm:flex items-center gap-3 opacity-70"
     >
-        <a
-            href={tl("footer.github-link")}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`${tl("footer.github")} (${tl("footer.opens-new-tab")})`}
-            class="footer-icon-container flex flex-col justify-center items-center cursor-pointer"
+        <span class="hud-barcode"></span>
+        <span class="hud-label" data-scramble data-scramble-delay="300"
+            >SCL / CL · {currentYear}</span
         >
-            <GithubIcon
-                class="footer-icon"
-                width={20}
-                height={20}
-                fill="#dddddd"
-                aria-hidden="true"
-            />
-        </a>
+    </div>
+</div>
 
-        <a
-            href={tl("footer.linkedin-link")}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`${tl("footer.linkedin")} (${tl("footer.opens-new-tab")})`}
-            class="footer-icon-container flex flex-col justify-center items-center cursor-pointer"
-        >
-            <LinkedinIcon
-                class="footer-icon"
-                width={20}
-                height={20}
-                fill="#dddddd"
-                aria-hidden="true"
-            />
-        </a>
+<div
+    class="relative flex flex-col items-center gap-5 px-4 text-text-presentation"
+>
+    <p class="hud-label opacity-70">
+        <span data-scramble>// {tl("footer.channels")}</span>
+    </p>
 
-        <button
-            type="button"
-            id="copy-email-button"
-            data-email={tl("footer.email-link")}
-            class="footer-icon-container flex flex-col justify-center items-center cursor-pointer bg-transparent border-0 p-0"
-            aria-label={tl("footer.copy-email")}
-        >
-            <EmailIcon
-                class="footer-icon"
-                width={27}
-                height={27}
-                fill="#dddddd"
-                aria-hidden="true"
-            />
-        </button>
+    <nav aria-label={tl("footer.socials-label")}>
+        <ul class="flex flex-wrap justify-center gap-3">
+            <li>
+                <a
+                    href={tl("footer.github-link")}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${tl("footer.github")} (${newTab})`}
+                    class="hud-link"
+                >
+                    <span class="hud-link-index" aria-hidden="true">01</span>
+                    <GithubIcon
+                        width={16}
+                        height={16}
+                        fill="currentColor"
+                        aria-hidden="true"
+                    />
+                    <span>{tl("footer.github")}</span>
+                    <span class="hud-link-action" aria-hidden="true">↗</span>
+                </a>
+            </li>
+            <li>
+                <a
+                    href={tl("footer.linkedin-link")}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${tl("footer.linkedin")} (${newTab})`}
+                    class="hud-link"
+                >
+                    <span class="hud-link-index" aria-hidden="true">02</span>
+                    <LinkedinIcon
+                        width={16}
+                        height={16}
+                        fill="currentColor"
+                        aria-hidden="true"
+                    />
+                    <span>{tl("footer.linkedin")}</span>
+                    <span class="hud-link-action" aria-hidden="true">↗</span>
+                </a>
+            </li>
+            <li>
+                <button
+                    type="button"
+                    id="copy-email-button"
+                    data-email={tl("footer.email-link")}
+                    data-copy={tl("footer.copy")}
+                    data-copied={tl("footer.copied")}
+                    aria-label={tl("footer.copy-email")}
+                    class="hud-link"
+                >
+                    <span class="hud-link-index" aria-hidden="true">03</span>
+                    <EmailIcon
+                        width={18}
+                        height={18}
+                        fill="currentColor"
+                        aria-hidden="true"
+                    />
+                    <span>{tl("footer.email")}</span>
+                    <span
+                        id="copy-email-label"
+                        class="hud-link-action"
+                        aria-hidden="true">{tl("footer.copy")}</span
+                    >
+                </button>
+            </li>
+        </ul>
     </nav>
     <p id="copy-email-status" class="sr-only" role="status" aria-live="polite">
     </p>
+
+    <p class="hud-label text-center opacity-80">
+        <span data-scramble data-scramble-delay="200">{tl("footer.sign")}</span>
+        <span class="hud-accent">&nbsp;·&nbsp;</span>
+        <span data-scramble data-scramble-delay="350"
+            >© {currentYear} MATI&lt;/&gt;</span
+        >
+    </p>
+</div>
+
+<section
+    class="sm:fixed relative mt-4 sm:mt-0 sm:bottom-4 sm:right-4 md:bottom-8 md:right-8 lg:bottom-10 lg:right-10 z-50 pointer-events-auto"
+>
+    <div class="flex flex-row sm:flex-col justify-center gap-2">
+        <LanguageToggle client:only="react" />
+        <DarkModeToggle client:only="react" />
+    </div>
 </section>
 
-<div class="flex flex-col justify-center items-center text-text-same">
-    <div>
-        <p id="footerSign" class="text-secondary opacity-0">
-            {tl("footer.sign")}
-        </p>
-        <div class="flex flex-row gap-x-1 items-center justify-center">
-            <p id="copyright" class="text-secondary opacity-0">&copy;</p>
-            <p id="copyright-year" class="text-secondary opacity-0">
-                {currentYear}
-            </p>
-        </div>
-    </div>
+<script>
+    // Copiar email al portapapeles con feedback visible y accesible
+    const button = document.getElementById("copy-email-button");
+    const label = document.getElementById("copy-email-label");
+    const status = document.getElementById("copy-email-status");
+    let resetTimer = 0;
 
-    <div>
-        <section
-            class="sm:fixed relative items-center justify-center sm:bottom-4 sm:right-4 opacity-50 md:bottom-8 md:right-8 lg:bottom-10 lg:right-10 z-50 pointer-events-auto"
-        >
-            <section class="flex flex-row sm:flex-col justify-center">
-                <LanguageToggle client:only="react" />
-                <DarkModeToggle client:only="react" />
-            </section>
-        </section>
-    </div>
-
-    <script>
-        // Copiar email al portapapeles con feedback accesible
-        const copyButton = document.getElementById("copy-email-button");
-        const copyStatus = document.getElementById("copy-email-status");
-        copyButton?.addEventListener("click", async () => {
-            const email = copyButton.getAttribute("data-email") ?? "";
-            try {
-                await navigator.clipboard.writeText(email);
-                if (copyStatus)
-                    copyStatus.textContent = `${email} copiado al portapapeles`;
-            } catch (err) {
-                if (copyStatus)
-                    copyStatus.textContent =
-                        "No se pudo copiar el email. Cópialo manualmente: " +
-                        email;
-            }
-        });
-    </script>
-    <script>
-        // animated hover for socials
-        const containers = document.querySelectorAll(".footer-icon-container");
-
-        containers.forEach((container) => {
-            const icon = container.querySelector(".footer-icon");
-
-            container.addEventListener("mouseenter", () => {
-                icon?.classList.remove("animate-moveFooterIconLeave");
-                icon?.classList.add("animate-moveFooterIcon");
-            });
-
-            container.addEventListener("click", () => {
-                icon?.classList.add("animate-clickFooterIcon");
-
-                icon?.addEventListener(
-                    "animationend",
-                    () => {
-                        icon.classList.remove("animate-clickFooterIcon");
-                    },
-                    { once: true },
-                );
-            });
-
-            container.addEventListener("mouseleave", () => {
-                icon?.classList.remove("animate-moveFooterIcon");
-                icon?.classList.add("animate-moveFooterIconLeave");
-            });
-        });
-    </script>
-    <script>
-        // animated hover for socials container
-        const footerIcons = document.getElementById("footer-icons-container");
-        const observer = new IntersectionObserver(
-            ([entry]) => {
-                if (!footerIcons) return;
-                if (entry.isIntersecting) {
-                    footerIcons.classList.remove("opacity-0");
-                    footerIcons.classList.add("animate-footerIconsAppear");
-                } else {
-                    footerIcons.classList.add("opacity-0");
-                    footerIcons.classList.remove("animate-footerIconsAppear");
-                }
-            },
-            { threshold: 0.1 },
-        );
-        if (footerIcons) observer.observe(footerIcons);
-    </script>
-    <script>
-        // animated footerSign text
-        const footerSign = document.getElementById("footerSign");
-        const copyRight = document.getElementById("copyright");
-        const copyRightYear = document.getElementById("copyright-year");
-        const observer = new IntersectionObserver(
-            ([entry]) => {
-                if (!footerSign) return;
-                if (entry.isIntersecting) {
-                    window.scrollTo({
-                        top: document.body.scrollHeight,
-                        behavior: "smooth",
-                    });
-                    footerSign.classList.remove("opacity-0");
-                    footerSign.classList.add("animate-revealLeftSign");
-                    footerSign.addEventListener("animationend", () => {
-                        copyRight?.classList.remove("opacity-0");
-                        copyRight?.classList.add("animate-copyRightLogo");
-                    });
-                    copyRight?.addEventListener("animationend", () => {
-                        copyRightYear?.classList.remove("opacity-0");
-                        copyRightYear?.classList.add("animate-copyRightYear");
-                    });
-                }
-            },
-            { threshold: 0.1 },
-        );
-        if (footerSign) observer.observe(footerSign);
-    </script>
-</div>
+    button?.addEventListener("click", async () => {
+        const email = button.dataset.email ?? "";
+        try {
+            await navigator.clipboard.writeText(email);
+            if (status) status.textContent = `${email} copiado al portapapeles`;
+            if (label) label.textContent = button.dataset.copied ?? "";
+            button.classList.add("is-done");
+            window.clearTimeout(resetTimer);
+            resetTimer = window.setTimeout(() => {
+                if (label) label.textContent = button.dataset.copy ?? "";
+                button.classList.remove("is-done");
+            }, 1600);
+        } catch {
+            if (status)
+                status.textContent =
+                    "No se pudo copiar el email. Cópialo manualmente: " + email;
+        }
+    });
+</script>
