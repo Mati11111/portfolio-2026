@@ -80,9 +80,9 @@
           "role": "Cover letter",
           "status": "Full career overview",
           "description": "A complete overview of his career, education and skills, in a non-technical format. Available to view as SVG or download as PDF.",
-          "view": "https://www.mati-dev.cl/components/documents/carta-presentacion.svg",
+          "view": "",
           "viewLabel": "View SVG",
-          "download": "https://www.mati-dev.cl/components/documents/carta-presentacion.pdf",
+          "download": "/documents/carta-presentacion-hud.pdf",
           "downloadName": "carta_presentacion_matias_chaparro.pdf",
           "downloadLabel": "Download PDF",
           "frameworks": []

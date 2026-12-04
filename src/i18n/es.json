@@ -80,9 +80,9 @@
           "role": "Carta de presentación",
           "status": "Recorrido completo",
           "description": "Recorrido completo de su trayectoria profesional, formación y habilidades, en un formato poco técnico. Disponible para ver en SVG o descargar en PDF.",
-          "view": "https://www.mati-dev.cl/components/documents/carta-presentacion.svg",
+          "view": "",
           "viewLabel": "Ver SVG",
-          "download": "https://www.mati-dev.cl/components/documents/carta-presentacion.pdf",
+          "download": "/documents/carta-presentacion-hud.pdf",
           "downloadName": "carta_presentacion_matias_chaparro.pdf",
           "downloadLabel": "Descargar PDF",
           "frameworks": []
