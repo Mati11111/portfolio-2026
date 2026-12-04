@@ -8,7 +8,7 @@
     --hud-mark: #181818;
     --hud-invert-bg: #181818;
     --hud-invert-fg: #dddddd;
-    --grid-bg: #c4c4c1;
+    --grid-bg: #e6e6e6;
     --grid-line: rgb(24 24 24 / 0.07);
     --grid-major: rgb(24 24 24 / 0.14);
     --color-accent: #ff5f1f;
@@ -264,20 +264,10 @@
     --grid-major: rgb(221 221 221 / 0.1);
 }
 
-/* ---------- Fondo: cuadrícula técnica (reemplaza los puntos) ---------- */
+/* ---------- Fondo: color plano (sin cuadrícula, cruces ni grano) ---------- */
 html body {
     background-color: var(--grid-bg);
-    background-image:
-        linear-gradient(var(--grid-major) 1px, transparent 1px),
-        linear-gradient(90deg, var(--grid-major) 1px, transparent 1px),
-        linear-gradient(var(--grid-line) 1px, transparent 1px),
-        linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
-    background-size:
-        120px 120px,
-        120px 120px,
-        24px 24px,
-        24px 24px;
-    background-position: center top;
+    background-image: none;
 }
 
 /* ---------- Detalles globales ---------- */
