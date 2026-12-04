@@ -1,0 +1,36 @@
+LINKEDIN · MATÍAS CHAPARRO · 2026
+Para copiar en "Acerca de" y en la experiencia de Anticipa S.A.
+
+==================== ACERCA DE (ESPAÑOL) ====================
+Ingeniero Civil Informático de la Universidad Andrés Bello y desarrollador full stack en Anticipa S.A., donde trabajo en soluciones para Fonasa. Construyo interfaces con React, TypeScript y Tailwind, y servicios con Python, FastAPI y SQLAlchemy sobre PostgreSQL, con migraciones en Alembic y pruebas con Pytest y Vitest.
+
+Antes pasé por una fintech (Forcast), procesos ETL y reportes (ENTIX), una plataforma con stack MERN (Servcon) y consultoría de rendimiento en AWS para el sector salud (Psys).
+
+Me motiva optimizar arquitecturas de software con un enfoque analítico y orientado a resultados. Incorporo agentes de IA en mi flujo de desarrollo y estoy profundizando en ciberseguridad, con especial interés en pentesting.
+
+==================== ABOUT (ENGLISH) ====================
+Computer Science Engineer (Universidad Andrés Bello) and full-stack developer at Anticipa S.A., building solutions for Fonasa, Chile's public health insurer. I build interfaces with React, TypeScript and Tailwind, and services with Python, FastAPI and SQLAlchemy on PostgreSQL, with Alembic migrations and tests in Pytest and Vitest.
+
+Before that I worked at a fintech (Forcast), on ETL pipelines and reporting (ENTIX), on a MERN-stack platform (Servcon), and as a consultant on AWS performance for the health sector (Psys).
+
+I like improving software architecture with an analytical, results-driven approach. I use AI agents as part of my development workflow, and I am deepening my knowledge of cybersecurity, with a particular interest in penetration testing.
+
+==================== EXPERIENCIA: ANTICIPA S.A. (ESPAÑOL) ====================
+Desarrollador Full-Stack · abril de 2026 - actualidad · Gran Santiago, Chile
+
+Desarrollo de soluciones full stack para Fonasa (sector salud público).
+- Front: interfaces en React, TypeScript y Tailwind, con estado en Zustand y pruebas en Vitest. Aporte a la librería de componentes reutilizables de los proyectos.
+- Back: APIs y servicios con Python, FastAPI y SQLAlchemy sobre PostgreSQL, migraciones con Alembic, sesión JWT y control de acceso por rol, y almacenamiento en S3.
+- Proyectos: SAFED (valorización y autorización de bonos, reportería, carga de prestaciones FIBE), Fonasa Tasks (tareas, notas, recursos y migración de datos) e inscripción de prestadores.
+
+Aptitudes: FastAPI · React · TypeScript · SQLAlchemy · PostgreSQL · Alembic · Zustand · Pytest · Vitest
+
+==================== EXPERIENCE: ANTICIPA S.A. (ENGLISH) ====================
+Full-Stack Developer · April 2026 - present · Greater Santiago, Chile
+
+Full-stack development for Fonasa (Chile's public health sector).
+- Front end: interfaces in React, TypeScript and Tailwind, with Zustand for state and Vitest for tests. Contributor to the shared component library used across the projects.
+- Back end: APIs and services in Python, FastAPI and SQLAlchemy on PostgreSQL, Alembic migrations, JWT sessions with role-based access control, and S3 storage.
+- Projects: SAFED (benefit voucher valuation and authorization, reporting, FIBE service loading), Fonasa Tasks (tasks, notes, resources and data migration) and provider enrollment.
+
+Skills: FastAPI · React · TypeScript · SQLAlchemy · PostgreSQL · Alembic · Zustand · Pytest · Vitest

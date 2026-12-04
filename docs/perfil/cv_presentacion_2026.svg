@@ -1,0 +1,133 @@
+<svg width="595" height="1110" viewBox="0 0 595 1110" xmlns="http://www.w3.org/2000/svg">
+  <!-- CV de presentación de Matías Chaparro. Rehecho por Vega (2026-11-17) con texto editable, sin trazos.
+       Paleta: #1E1E1E texto, #424242 secundario, #575A4B fechas, #CFCFEA acento suave.
+       Fuente sugerida: Barlow Condensed (si no está instalada, cae a Roboto Condensed o Arial Narrow). -->
+  <style>
+    text { font-family: 'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; fill: #1E1E1E; }
+    .name { font-size: 34px; font-weight: 700; letter-spacing: 1px; }
+    .role { font-size: 15px; fill: #424242; }
+    .contact { font-size: 9.5px; fill: #424242; }
+    .h { font-size: 18px; font-weight: 700; letter-spacing: 0.5px; }
+    .org { font-size: 16px; }
+    .pos { font-size: 9.5px; font-style: italic; fill: #424242; }
+    .body { font-size: 9.5px; fill: #424242; }
+    .date { font-size: 7.5px; fill: #575A4B; text-anchor: end; }
+    .label { font-size: 9.5px; font-weight: 700; fill: #1E1E1E; }
+  </style>
+  <rect width="595" height="1110" fill="#FFFFFF"/>
+
+  <!-- Encabezado -->
+  <text x="40" y="62" class="name">MATÍAS CHAPARRO</text>
+  <text x="40" y="86" class="role">Desarrollador Full-Stack · Ingeniero Civil Informático</text>
+  <circle cx="45" cy="105" r="5" fill="#1E1E1E"/>
+  <text x="55" y="108" class="contact">matias.chaparro.mail@gmail.com</text>
+  <circle cx="190" cy="105" r="5" fill="#1E1E1E"/>
+  <text x="200" y="108" class="contact">mati-dev.cl</text>
+  <circle cx="262" cy="105" r="5" fill="#1E1E1E"/>
+  <text x="272" y="108" class="contact">linkedin.com/in/matías-chaparro-díaz-a6749027a</text>
+  <line x1="40" y1="122" x2="555" y2="122" stroke="#1E1E1E" stroke-width="1"/>
+
+  <!-- Sobre mí -->
+  <text x="40" y="152" class="h">SOBRE MÍ</text>
+  <text x="40" y="172" class="body">Soy Ingeniero Civil Informático de la Universidad Andrés Bello y trabajo como Desarrollador Full-Stack en Anticipa S.A.,</text>
+  <text x="40" y="185" class="body">donde desarrollo sistemas para Fonasa. Construyo tanto las pantallas que usan las personas como los servicios y las bases</text>
+  <text x="40" y="198" class="body">de datos que las sostienen, y me gusta entender el negocio para resolver problemas reales.</text>
+  <text x="40" y="214" class="body">He trabajado en salud, finanzas, construcción y datos. Hoy incorporo agentes de inteligencia artificial en mi forma de</text>
+  <text x="40" y="227" class="body">trabajar y sigo formándome en ciberseguridad, con especial interés en pentesting.</text>
+  <line x1="40" y1="245" x2="555" y2="245" stroke="#CFCFEA" stroke-width="1"/>
+
+  <!-- Línea de tiempo -->
+  <line x1="62" y1="287" x2="62" y2="900" stroke="#1E1E1E" stroke-width="2"/>
+
+  <!-- Estudios -->
+  <circle cx="62" cy="276" r="11" fill="#1E1E1E"/>
+  <text x="90" y="282" class="h">ESTUDIOS</text>
+  <circle cx="62" cy="312" r="5" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="2.5"/>
+  <text x="48" y="309" class="date">2025</text>
+  <line x1="32" y1="312" x2="48" y2="312" stroke="#A89B9D" stroke-width="0.5"/>
+  <text x="48" y="320" class="date">2020</text>
+  <text x="90" y="317" class="org">Universidad Andrés Bello</text>
+  <text x="90" y="332" class="pos">Ingeniería Civil Informática</text>
+  <text x="90" y="347" class="body">Formación en desarrollo de software, bases de datos y arquitectura, con bases en Machine Learning y Computer Vision.</text>
+  <text x="90" y="360" class="body">Tesis: sistema embebido que integra modelos de IA para procesar voz y texto, pensado como una solución accesible</text>
+  <text x="90" y="373" class="body">y de bajo costo.</text>
+
+  <!-- Experiencia -->
+  <circle cx="62" cy="410" r="11" fill="#1E1E1E"/>
+  <text x="90" y="416" class="h">EXPERIENCIA LABORAL</text>
+
+  <circle cx="62" cy="446" r="5" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="2.5"/>
+  <text x="48" y="443" class="date">HOY</text>
+  <line x1="32" y1="446" x2="48" y2="446" stroke="#A89B9D" stroke-width="0.5"/>
+  <text x="48" y="454" class="date">ABR 26</text>
+  <text x="90" y="451" class="org">Anticipa S.A. · cliente Fonasa</text>
+  <text x="90" y="466" class="pos">Desarrollador Full-Stack · abril 2026 a la fecha</text>
+  <text x="90" y="481" class="body">Desarrollo de punta a punta en varios sistemas de Fonasa: SAFED, donde participo en la valorización y autorización</text>
+  <text x="90" y="494" class="body">de bonos, la reportería y la carga de prestaciones por catástrofe; Fonasa Tasks, la herramienta interna de tareas,</text>
+  <text x="90" y="507" class="body">notas y recursos, incluida la migración de sus datos; y la inscripción de prestadores.</text>
+  <text x="90" y="520" class="body">Aporto además a la librería de componentes que comparten los equipos, y cuido el acceso por roles y la calidad</text>
+  <text x="90" y="533" class="body">con pruebas automáticas.</text>
+
+  <circle cx="62" cy="568" r="5" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="2.5"/>
+  <text x="48" y="565" class="date">ABR 26</text>
+  <line x1="32" y1="568" x2="48" y2="568" stroke="#A89B9D" stroke-width="0.5"/>
+  <text x="48" y="576" class="date">FEB 26</text>
+  <text x="90" y="573" class="org">Apiux Tech · cliente Fonasa</text>
+  <text x="90" y="588" class="pos">Desarrollador Full-Stack · febrero a abril 2026</text>
+  <text x="90" y="603" class="body">Primer paso en los proyectos de Fonasa: desarrollo de pantallas y servicios para procesos internos, con foco en una</text>
+  <text x="90" y="616" class="body">experiencia clara para el usuario y en sistemas que puedan crecer sin perder estabilidad.</text>
+
+  <circle cx="62" cy="651" r="5" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="2.5"/>
+  <text x="48" y="648" class="date">NOV 25</text>
+  <line x1="32" y1="651" x2="48" y2="651" stroke="#A89B9D" stroke-width="0.5"/>
+  <text x="48" y="659" class="date">JUL 25</text>
+  <text x="90" y="656" class="org">Forcast</text>
+  <text x="90" y="671" class="pos">Desarrollador Full-Stack · remoto · julio a noviembre 2025</text>
+  <text x="90" y="686" class="body">Fintech del sector financiero. Mejoré los flujos de usuario de la plataforma y mantuve sus servicios, integrando</text>
+  <text x="90" y="699" class="body">verificación de identidad y la red Stellar. Participé en despliegues y trabajé con metodologías ágiles.</text>
+
+  <circle cx="62" cy="734" r="5" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="2.5"/>
+  <text x="48" y="731" class="date">ABR 25</text>
+  <line x1="32" y1="734" x2="48" y2="734" stroke="#A89B9D" stroke-width="0.5"/>
+  <text x="48" y="742" class="date">ENE 25</text>
+  <text x="90" y="739" class="org">ENTIX</text>
+  <text x="90" y="754" class="pos">Desarrollador ETL · remoto · enero a abril 2025</text>
+  <text x="90" y="769" class="body">Procesos de extracción, transformación y carga de datos con Informatica PowerCenter. Diseñé consultas y tablas,</text>
+  <text x="90" y="782" class="body">preparé reportes en Power BI y documenté los procesos para asegurar datos íntegros y eficientes.</text>
+
+  <circle cx="62" cy="817" r="5" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="2.5"/>
+  <text x="48" y="814" class="date">ENE 24</text>
+  <line x1="32" y1="817" x2="48" y2="817" stroke="#A89B9D" stroke-width="0.5"/>
+  <text x="48" y="825" class="date">AGO 23</text>
+  <text x="90" y="822" class="org">Servcon Obras Civiles</text>
+  <text x="90" y="837" class="pos">Desarrollador Full-Stack · agosto 2023 a enero 2024</text>
+  <text x="90" y="852" class="body">Diseño, desarrollo y puesta en marcha de la plataforma web de la empresa. Lideré la planificación técnica, configuré</text>
+  <text x="90" y="865" class="body">el servidor y su seguridad, y dejé el sistema estable y fácil de mantener.</text>
+
+  <circle cx="62" cy="900" r="5" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="2.5"/>
+  <text x="48" y="897" class="date">JUN 23</text>
+  <line x1="32" y1="900" x2="48" y2="900" stroke="#A89B9D" stroke-width="0.5"/>
+  <text x="48" y="908" class="date">MAR 23</text>
+  <text x="90" y="905" class="org">Psys</text>
+  <text x="90" y="920" class="pos">Desarrollador Back-End · consultor TI · marzo a junio 2023</text>
+  <text x="90" y="935" class="body">Empresa del sector salud. Analicé el rendimiento de sus plataformas web en la nube, identifiqué cuellos de botella</text>
+  <text x="90" y="948" class="body">y propuse mejoras de eficiencia, estabilidad y escalabilidad.</text>
+
+  <line x1="40" y1="975" x2="555" y2="975" stroke="#CFCFEA" stroke-width="1"/>
+
+  <!-- Especialidades -->
+  <text x="40" y="1000" class="h">ESPECIALIDADES</text>
+  <text x="40" y="1018" class="body"><tspan class="label">Frontend: </tspan>React, TypeScript, Tailwind</text>
+  <text x="40" y="1031" class="body"><tspan class="label">Backend: </tspan>Python, FastAPI, Node.js</text>
+  <text x="40" y="1044" class="body"><tspan class="label">Datos: </tspan>PostgreSQL, SQL, Oracle, MongoDB, Power BI</text>
+  <text x="40" y="1057" class="body"><tspan class="label">Infraestructura: </tspan>Docker, AWS, Linux, CI/CD</text>
+  <text x="40" y="1070" class="body"><tspan class="label">Forma de trabajo: </tspan>metodologías ágiles, agentes de IA, pruebas automáticas</text>
+
+  <!-- Idiomas y certificados -->
+  <text x="340" y="1000" class="h">IDIOMAS</text>
+  <text x="340" y="1018" class="body">Español nativo</text>
+  <text x="340" y="1031" class="body">Inglés profesional</text>
+  <text x="340" y="1057" class="h">CERTIFICADOS</text>
+  <text x="340" y="1075" class="body">Ingeniero Civil Informático (UNAB)</text>
+  <text x="340" y="1088" class="body">Introduction to Cybersecurity</text>
+</svg>

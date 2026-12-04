@@ -1,0 +1,52 @@
+% CV Harvard (3 últimas experiencias). Matías Chaparro, 2026.
+% Compilar: pdflatex cv_matias_chaparro_2026.tex  ->  cv_matias_chaparro_2026.pdf
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage[left=1.6cm,top=1.5cm,right=1.6cm,bottom=1.2cm]{geometry}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\newcommand{\sectionhead}[1]{\vspace{8pt}{\large\textbf{#1}}\\[-4pt]\rule{\linewidth}{0.4pt}\vspace{2pt}}
+
+\begin{document}
+\begin{center}
+  {\LARGE\textbf{Matías Chaparro Díaz}}\\[4pt]
+  Desarrollador Full-Stack \textbullet{} Santiago, Chile\\
+  matias.chaparro.mail@gmail.com \textbullet{} mati-dev.cl \textbullet{} linkedin.com/in/matías-chaparro-díaz-a6749027a
+\end{center}
+
+\sectionhead{Perfil}
+Ingeniero Civil Informático con experiencia full stack en el sector salud (Fonasa). Construyo interfaces con React y TypeScript y servicios con Python, FastAPI y SQLAlchemy sobre PostgreSQL. Incorporo agentes de IA en mi flujo de desarrollo y profundizo en ciberseguridad.
+
+\sectionhead{Experiencia}
+\textbf{Anticipa S.A.} \hfill Santiago, Chile\\
+\textit{Desarrollador Full-Stack (cliente: Fonasa)} \hfill Abril 2026 -- Presente
+\begin{itemize}[noitemsep, topsep=2pt]
+  \item Front: React, TypeScript, Tailwind, Zustand; pruebas con Vitest; aporte a una librería de componentes reutilizables.
+  \item Back: APIs con Python, FastAPI y SQLAlchemy sobre PostgreSQL; migraciones con Alembic; sesión JWT y acceso por rol; almacenamiento en S3; pruebas con Pytest.
+  \item Proyectos: SAFED (valorización y autorización de bonos, reportería), Fonasa Tasks (tareas, notas y recursos) e inscripción de prestadores.
+\end{itemize}
+
+\textbf{Apiux Tech} \hfill Santiago, Chile\\
+\textit{Desarrollador Full-Stack} \hfill Febrero 2026 -- Abril 2026
+\begin{itemize}[noitemsep, topsep=2pt]
+  \item Soluciones full stack para Fonasa con React, Tailwind y TypeScript en el front, y Python, FastAPI y SQLAlchemy en el back.
+  \item Microservicios y APIs para procesos internos, con foco en escalabilidad.
+\end{itemize}
+
+\textbf{Forcast} \hfill Remoto\\
+\textit{Desarrollador Full-Stack} \hfill Julio 2025 -- Noviembre 2025
+\begin{itemize}[noitemsep, topsep=2pt]
+  \item Fintech: interfaces con React y APIs REST con Node.js; despliegues con Docker y CI/CD; integración de Stellar y Soroban; trabajo ágil con Jira.
+\end{itemize}
+
+\sectionhead{Formación}
+\textbf{Universidad Andrés Bello} \hfill Santiago, Chile\\
+Ingeniería Civil Informática \hfill 2020 -- 2025
+
+\sectionhead{Habilidades}
+\textbf{Front:} React, TypeScript, Tailwind, Zustand, Vitest. \textbf{Back:} Python, FastAPI, SQLAlchemy, Alembic, Pydantic, Pytest. \textbf{Datos:} PostgreSQL, SQL, Oracle PL/SQL. \textbf{Infra:} Docker, AWS (S3), CI/CD, Linux, Git. \textbf{Idiomas:} Español (nativo), Inglés (profesional completo). \textbf{Certificación:} Introduction to Cybersecurity.
+\end{document}

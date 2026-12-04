@@ -1,0 +1,56 @@
+CV DE PRESENTACIÓN · MATÍAS CHAPARRO · 2026
+Texto del archivo cv_presentacion_2026.svg
+
+MATÍAS CHAPARRO
+Desarrollador Full-Stack · Ingeniero Civil Informático
+matias.chaparro.mail@gmail.com · mati-dev.cl · linkedin.com/in/matías-chaparro-díaz-a6749027a
+
+SOBRE MÍ
+Soy Ingeniero Civil Informático de la Universidad Andrés Bello y trabajo como Desarrollador Full-Stack en Anticipa S.A., donde desarrollo sistemas para Fonasa. Construyo tanto las pantallas que usan las personas como los servicios y las bases de datos que las sostienen, y me gusta entender el negocio para resolver problemas reales.
+
+He trabajado en salud, finanzas, construcción y datos. Hoy incorporo agentes de inteligencia artificial en mi forma de trabajar y sigo formándome en ciberseguridad, con especial interés en pentesting.
+
+ESTUDIOS
+Universidad Andrés Bello (2020 - 2025)
+Ingeniería Civil Informática
+Formación en desarrollo de software, bases de datos y arquitectura, con bases en Machine Learning y Computer Vision. Tesis: sistema embebido que integra modelos de IA para procesar voz y texto, pensado como una solución accesible y de bajo costo.
+
+EXPERIENCIA LABORAL
+Anticipa S.A. · cliente Fonasa (abril 2026 - hoy)
+Desarrollador Full-Stack
+Desarrollo de punta a punta en varios sistemas de Fonasa: SAFED, donde participo en la valorización y autorización de bonos, la reportería y la carga de prestaciones por catástrofe; Fonasa Tasks, la herramienta interna de tareas, notas y recursos, incluida la migración de sus datos; y la inscripción de prestadores. Aporto además a la librería de componentes que comparten los equipos, y cuido el acceso por roles y la calidad con pruebas automáticas.
+
+Apiux Tech · cliente Fonasa (febrero 2026 - abril 2026)
+Desarrollador Full-Stack
+Primer paso en los proyectos de Fonasa: desarrollo de pantallas y servicios para procesos internos, con foco en una experiencia clara para el usuario y en sistemas que puedan crecer sin perder estabilidad.
+
+Forcast (julio 2025 - noviembre 2025)
+Desarrollador Full-Stack · remoto
+Fintech del sector financiero. Mejoré los flujos de usuario de la plataforma y mantuve sus servicios, integrando verificación de identidad y la red Stellar. Participé en despliegues y trabajé con metodologías ágiles.
+
+ENTIX (enero 2025 - abril 2025)
+Desarrollador ETL · remoto
+Procesos de extracción, transformación y carga de datos con Informatica PowerCenter. Diseñé consultas y tablas, preparé reportes en Power BI y documenté los procesos para asegurar datos íntegros y eficientes.
+
+Servcon Obras Civiles (agosto 2023 - enero 2024)
+Desarrollador Full-Stack
+Diseño, desarrollo y puesta en marcha de la plataforma web de la empresa. Lideré la planificación técnica, configuré el servidor y su seguridad, y dejé el sistema estable y fácil de mantener.
+
+Psys (marzo 2023 - junio 2023)
+Desarrollador Back-End · consultor TI
+Empresa del sector salud. Analicé el rendimiento de sus plataformas web en la nube, identifiqué cuellos de botella y propuse mejoras de eficiencia, estabilidad y escalabilidad.
+
+ESPECIALIDADES
+Frontend: React, TypeScript, Tailwind
+Backend: Python, FastAPI, Node.js
+Datos: PostgreSQL, SQL, Oracle, MongoDB, Power BI
+Infraestructura: Docker, AWS, Linux, CI/CD
+Forma de trabajo: metodologías ágiles, agentes de IA, pruebas automáticas
+
+IDIOMAS
+Español nativo
+Inglés profesional
+
+CERTIFICADOS
+Ingeniero Civil Informático (UNAB)
+Introduction to Cybersecurity
